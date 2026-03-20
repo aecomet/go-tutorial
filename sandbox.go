@@ -6,6 +6,7 @@ import (
 
 	"go-tutorial/app"
 	"go-tutorial/part2"
+	"go-tutorial/part3"
 )
 
 func main() {
@@ -43,4 +44,32 @@ func main() {
 	part2.SwitchWithNoConditionGo()
 	part2.DeferGo()
 	part2.DeferMultipleGo()
+
+	// Call the main function from part3 package
+	part3.PointersGo()
+	part3.StructsGo()
+	part3.StructFieldsGo()
+	part3.StructLiteralsGo()
+	part3.StructPointersGo()
+	part3.ArraysGo()
+	part3.SlicesGo()
+	part3.SliceLiteralsGo()
+	part3.SliceBoundsGo()
+	part3.SliceLenCapGo()
+	part3.SlicesPointersGo()
+	part3.NilSlicesGo()
+	part3.MakingSlicesGo()
+	part3.SlicesOfSliceGo()
+	part3.AppendGo()
+	part3.RangeGo()
+	part3.RangeContinuedGo()
+	part3.ExerciseSlicesGo()
+	part3.MapsGo()
+	part3.MapsLiteralGo()
+	part3.MapsLiteralContinuedGo()
+	part3.MutatingMapsGo()
+	part3.ExerciseMapsGo()
+	part3.FunctionValuesGo()
+	part3.FunctionClosuresGo()
+	part3.ExerciseFibonacciClosureGo()
 }
