@@ -5,6 +5,7 @@ import (
 	"time"
 
 	"go-tutorial/app"
+	"go-tutorial/part2"
 )
 
 func main() {
@@ -27,4 +28,19 @@ func main() {
 	app.TypeInterfaceGo()
 	app.ConstantsGo()
 	app.NumericConstantsGo()
+
+	// Call the main function from part2 package
+	part2.ForLoopGo()
+	part2.ForLoopContinuedGo()
+	part2.ForLoopIsGosWhileGo()
+	part2.ForeverGo()
+	part2.IfGo()
+	part2.IfAndElseGo()
+	part2.IfWithAShortStatementGo()
+	part2.ExerciseLoopsAndFunctionsGo()
+	part2.SwitchGo()
+	part2.SwitchEvaluationOrderGo()
+	part2.SwitchWithNoConditionGo()
+	part2.DeferGo()
+	part2.DeferMultipleGo()
 }
