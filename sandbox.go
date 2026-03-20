@@ -8,6 +8,7 @@ import (
 	"go-tutorial/part2"
 	"go-tutorial/part3"
 	"go-tutorial/part4"
+	"go-tutorial/part5"
 )
 
 func main() {
@@ -100,4 +101,15 @@ func main() {
 	part4.ExerciseRotReaderGo()
 	part4.ImagesGo()
 	part4.ExerciseImagesGo()
+
+	// Call the main function from part5 package
+	part5.GoroutinesGo()
+	part5.ChannelsGo()
+	part5.BufferedChannelsGo()
+	part5.RangeAndCloseGo()
+	part5.SelectGo()
+	part5.DefaultSelectionGo()
+	part5.ExerciseEquivalentBinaryTreesGo()
+	part5.MutexCounterGo()
+	part5.ExerciseWebCrawlerGo()
 }
