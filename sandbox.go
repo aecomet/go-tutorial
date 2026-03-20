@@ -7,6 +7,7 @@ import (
 	"go-tutorial/app"
 	"go-tutorial/part2"
 	"go-tutorial/part3"
+	"go-tutorial/part4"
 )
 
 func main() {
@@ -72,4 +73,31 @@ func main() {
 	part3.FunctionValuesGo()
 	part3.FunctionClosuresGo()
 	part3.ExerciseFibonacciClosureGo()
+
+	// Call the main function from part4 package
+	part4.MethodsGo()
+	part4.MethodsFuncsGo()
+	part4.MethodsContinuedGo()
+	part4.MethodsPointerGo()
+	part4.MethodsPointersExplainedGo()
+	part4.IndirectionGo()
+	part4.IndirectionValuesGo()
+	part4.MethodsWithPointerReceiversGo()
+	part4.InterfacesGo()
+	part4.InterfacesAreSatisfiedImplicitlyGo()
+	part4.InterfaceValuesGo()
+	part4.InterfaceValuesWithNilGo()
+	part4.NilInterfaceValuesGo()
+	part4.EmptyInterfaceGo()
+	part4.TypeAssertionsGo()
+	part4.TypeSwitchesGo()
+	part4.StringerGo()
+	part4.ExerciseStringerGo()
+	part4.ErrorsGo()
+	part4.ExerciseErrorsGo()
+	part4.ReaderGo()
+	part4.ExerciseReaderGo()
+	part4.ExerciseRotReaderGo()
+	part4.ImagesGo()
+	part4.ExerciseImagesGo()
 }
